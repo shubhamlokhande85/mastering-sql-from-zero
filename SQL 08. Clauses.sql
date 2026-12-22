@@ -79,7 +79,7 @@ Select * From Table_Name1 Join_Name Table_Name2
 ON Table_Name1.Common_Column_Name = Table_Name2.Common_Column_Name ; 
  */ 
  
-# NOTE : In next Chaptor Joins covered in details  -- SQL 08. Joins 
+# NOTE : In next Chaptor Joins covered in details  -- SQL 09. Joins 
 
 -- Eg 
 select * from student join smarks 
