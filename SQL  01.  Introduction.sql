@@ -15,7 +15,6 @@
 -- SQL CTEs 
 -- SQL Subquery 
 -- SQL View
--- SQL Set Operators 
 -- SQL Acid Property 
 -- SQL Normalization & Denormalization 
 -- SQL Safe Mode 
