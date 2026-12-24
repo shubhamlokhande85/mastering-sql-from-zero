@@ -31,7 +31,7 @@ No.   Rule
 
 
 # 1. Left Join
--- In sql left join return all record from left table and matching records from right table 
+-- In sql left join return all records from left table and matching records from right table 
 -- LEFT JOIN returns all records from the left table and matching records from the right table.
 -- If there is no matching record in the right table, SQL returns NULL
 
@@ -45,6 +45,9 @@ table1.common_col = table2.common.col ;
 */ 
 
 -- Eg
+Use sqlmastery ;
+show tables;
+
 select * 
 from student 
 LEFT JOIN smarks 
@@ -54,7 +57,7 @@ student.sid = smarks.sid ;
 
 
 # 2. Right join 
--- In Sql right join return all records from right table and matchinh records from left table 
+-- In Sql right join return all records from right table and matching records from left table 
 -- if there is no matching records in left table then it returns null 
 -- syntax 
 /*
